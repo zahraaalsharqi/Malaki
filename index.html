@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Malaki ❤️</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff5f5;
+      color: #3b0008;
+      text-align: center;
+    }
+
+    .floating-banner {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #3b0008;
+      color: #fff0f0;
+      padding: 8px;
+      font-size: 14px;
+      font-family: serif;
+      letter-spacing: 1px;
+      z-index: 999;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 20px 20px;
+      background-color: #fff5f5;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    header a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #5c0a12;
+      font-size: 16px;
+      padding: 6px 12px;
+      border-radius: 12px;
+      background-color: rgba(91, 10, 18, 0.08);
+      transition: transform 0.3s ease, background-color 0.3s ease;
+      cursor: pointer;
+    }
+
+    header a:hover {
+      transform: scale(2);
+      background-color: rgba(91, 10, 18, 0.18);
+    }
+
+    section {
+      padding: 60px 20px;
+    }
+
+    .countdown-section {
+      background-color: #fbecec;
+    }
+
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .countdown-box {
+      background-color: white;
+      border-radius: 20px;
+      width: 100px;
+      height: 100px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .countdown-box:hover {
+      transform: scale(1.05);
+    }
+
+    .image-section {
+      background-color: #f7dada;
+      padding: 40px 20px;
+    }
+
+    .image-section img {
+      max-width: 300px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .image-section h2 {
+      font-weight: bold;
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: #3b0008;
+    }
+
+    .image-section p {
+      font-size: 18px;
+      margin-top: 0;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+      color: #3b0008;
+    }
+
+    .grid-section {
+      display: grid;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .bond-grid,
+    .special-grid {
+      grid-template-columns: repeat(3, minmax(250px, 1fr));
+    }
+
+    .box {
+      background-color: white;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .box:hover {
+      transform: scale(1.03);
+    }
+
+    .box h3 {
+      color: #5c0a12;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+      color: #3b0008;
+      font-size: 16px;
+    }
+
+    .box i {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #5c0a12;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      font-size: 14px;
+      color: #5c0a12;
+      background-color: #fcecec;
+    }
+  </style>
+</head>
+<body>
+  <div class="floating-banner">
+    This friendship is stitched into the fabric of forever ♡
+  </div>
+
+  <header>
+  <div>For Malaki</div>
+  <div>
+    <a href="#bond">The Beauty of Us</a>
+    <a href="#special">The Magic Within You</a>
+    <a href="#forever">Forever Moments</a>
+    <a href="#words">Words from My Heart</a>
+  </div>
+</header>
+
+  <section class="countdown-section">
+    <h2>Counting the Moments Until You Are Celebrated</h2>
+    <div class="countdown" id="countdown">
+      <div class="countdown-box"><span id="days">00</span><br>Days</div>
+      <div class="countdown-box"><span id="hours">00</span><br>Hours</div>
+      <div class="countdown-box"><span id="minutes">00</span><br>Minutes</div>
+      <div class="countdown-box"><span id="seconds">00</span><br>Seconds</div>
+    </div>
+  </section>
+
+  <section class="image-section">
+    <h2>Happy Birthday, Dearest Malaki ❤️</h2>
+    <img src="malaki.jpg" alt="Malaki" />
+    <p>
+      You are not simply a friend. You are my heart’s reflection, the one who brings joy into silence and meaning into every conversation. From our late night calls to those carefree drives, every second with you is something I will always hold close.
+    </p>
+  </section>
+
+  <section id="bond">
+    <h2>The Beauty of Us</h2>
+    <div class="grid-section bond-grid">
+      <div class="box">
+        <i class="fas fa-car"></i>
+        <h3>Moments on the Road</h3>
+        <p>Even the shortest ride becomes unforgettable when we are together. Music, laughter, and that quiet feeling of being safe creates something truly sacred.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-phone"></i>
+        <h3>Endless Calls</h3>
+        <p>From sunrise to midnight, your voice has been my anchor. You make even the quietest moments feel understood and alive.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-heart"></i>
+        <h3>Deeper Conversations</h3>
+        <p>You have seen the truest parts of me and stayed with love. Our connection is not surface, it is soul deep and timeless.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-star"></i>
+        <h3>Shared Laughter</h3>
+        <p>We laugh like the world is ours. With you, joy is never temporary. It settles deep, lasting long after the moment has passed.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-moon"></i>
+        <h3>All Night Conversations</h3>
+        <p>Time disappears when we talk. You never make me feel like too much. You make the night feel like home.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-shield-heart"></i>
+        <h3>A Safe Place</h3>
+        <p>When life grows heavy, your presence lightens it. I never had to explain myself to you. You just knew. You just stayed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="special" style="background-color: #fbecec;">
+    <h2>The Magic Within You</h2>
+    <div class="grid-section special-grid">
+      <div class="box">
+        <i class="fas fa-angel"></i>
+        <h3>A Gentle Soul</h3>
+        <p>Your presence calms, your heart heals, and your kindness lingers long after you leave the room. You are softness in a world that often forgets how to be tender.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-laugh-beam"></i>
+        <h3>Light in Human Form</h3>
+        <p>You make everything better. With just one smile, one word, or one glance, you remind everyone how beautiful it feels to be truly seen.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-hands-heart"></i>
+        <h3>A Love That Stays</h3>
+        <p>In your friendship I have found grace, loyalty, and a rare kind of peace. You are love, embodied and effortless.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-dove"></i>
+        <h3>A Pure Heart</h3>
+        <p>You are kindness unshaken. You walk through life with grace, offering softness to a world that often gives you storms.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-sparkles"></i>
+        <h3>A Quiet Spark</h3>
+        <p>You shine in ways that ask for no attention. Your beauty is quiet, deep, the kind that moves souls, not eyes.</p>
+      </div>
+
+      <div class="box">
+        <i class="fas fa-sun"></i>
+        <h3>You Deserve Everything</h3>
+        <p>May your life be filled with the same love you offer so effortlessly. I pray that every goodness in this world finds its way to you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background-color: #f5cfcf;">
+    <h2 style="color: #3b0008;">Forever Moments</h2>
+    <p style="max-width: 650px; margin: 0 auto; color: #3b0008; font-size: 18px;">
+      When I close my eyes, I see flashes of you, us in the car, laughing about everything and nothing. Late-night calls where sleep never mattered. The quiet calm of your presence when I didn’t have the words. Our friendship has become a memory box of joy, one that I open every day and smile.
+    </p>
+  </section>
+
+  <section style="background-color: #fff0f0;">
+    <h2 style="color: #5c0a12;">Words from My Heart</h2>
+    <p style="max-width: 700px; margin: 0 auto; font-size: 18px; color: #3b0008; line-height: 1.8;">
+      My dearest Malaki, you are the most unexpected gift this life has ever given me. You are more than a friend, you are a safe space, a healer, a celebration of everything right in this world. I pray every joy finds you, just like you have found me in every season of my heart. I will always be thankful for you.
+    </p>
+  </section>
+
+  <section style="background-color: #f9d8d8; color: #3b0008;">
+    <p style="font-size: 18px; margin-bottom: 10px;">No memory, no joy, no version of this life would be complete without you beside me.</p>
+    <p style="font-size: 22px; font-weight: bold;">You are my once in a lifetime, Malaki ❤</p>
+  </section>
+
+  <footer>
+    &copy; Zahraa Loves You ❤️
+  </footer>
+
+  <script>
+    const countdownDate = new Date("Aug 06, 2026 00:00:00").getTime();
+
+    const countdownFunction = setInterval(() => {
+      const now = new Date().getTime();
+      const distance = countdownDate - now;
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("days").innerText = days;
+      document.getElementById("hours").innerText = hours;
+      document.getElementById("minutes").innerText = minutes;
+      document.getElementById("seconds").innerText = seconds;
+
+      if (distance < 0) {
+        clearInterval(countdownFunction);
+        document.getElementById("countdown").innerHTML =
+          "<div class='countdown-box'>Today is your day, and every moment belongs to you ❤️</div>";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>
